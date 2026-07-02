@@ -16,6 +16,8 @@ const dailyTasks = [
             { text: "check garden visitors" },
         ],
     },
+    { text: "use ubik's cube to earn motes" },
+    { text: "do your daily experiments"}
 ];
 
 const STORAGE_KEY = "skyblock-daily-tasks";
